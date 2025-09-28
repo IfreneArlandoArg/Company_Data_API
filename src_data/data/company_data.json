@@ -1,0 +1,100 @@
+{
+    "employees": [
+        {
+            "id": "EMP001",
+            "firstName": "Alice",
+            "lastName": "Smith",
+            "position": "Software Engineer",
+            "department": "Engineering",
+            "email": "alice.smith@example.com"
+        },
+        {
+            "id": "EMP002",
+            "firstName": "Bob",
+            "lastName": "Johnson",
+            "position": "Project Manager",
+            "department": "Operations",
+            "email": "bob.johnson@example.com"
+        },
+        {
+            "id": "EMP003",
+            "firstName": "Charlie",
+            "lastName": "Brown",
+            "position": "UX Designer",
+            "department": "Design",
+            "email": "charlie.brown@example.com"
+        },
+        {
+            "id": "EMP004",
+            "firstName": "Diana",
+            "lastName": "Prince",
+            "position": "Marketing Specialist",
+            "department": "Marketing",
+            "email": "diana.prince@example.com"
+        },
+        {
+            "firstName": "Ifrene",
+            "lastName": "Arlando A",
+            "position": "Softwware Developer",
+            "department": "Engineering",
+            "email": "arlandoifrene@gmail.com",
+            "id": "EMP6326F22B"
+        }
+    ],
+    "departments": [
+        {
+            "id": "DEPT01",
+            "name": "Engineering",
+            "manager": "EMP002"
+        },
+        {
+            "id": "DEPT02",
+            "name": "Operations",
+            "manager": "EMP002"
+        },
+        {
+            "id": "DEPT03",
+            "name": "Design",
+            "manager": "EMP003"
+        },
+        {
+            "id": "DEPT04",
+            "name": "Marketing",
+            "manager": "EMP004"
+        }
+    ],
+    "projects": [
+        {
+            "id": "PROJ001",
+            "name": "Website Redesign",
+            "department": "Design",
+            "lead": "EMP003",
+            "members": [
+                "EMP001",
+                "EMP003"
+            ]
+        },
+        {
+            "id": "PROJ002",
+            "name": "Product Launch",
+            "department": "Marketing",
+            "lead": "EMP004",
+            "members": [
+                "EMP004",
+                "EMP002"
+            ]
+        }
+    ],
+    "locations": [
+        {
+            "id": "LOC01",
+            "name": "Headquarters",
+            "address": "123 Main St, Cityville"
+        },
+        {
+            "id": "LOC02",
+            "name": "Remote",
+            "address": "Various"
+        }
+    ]
+}
